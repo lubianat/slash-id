@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Slash ID",
+  "version": "0.0.1",
+  "description": "Expands /ids into your IDS in text fields (e.g. ORCID).",
+  "permissions": ["storage"],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "action": {
+    "default_title": "Slash ID",
+    "default_popup": "options.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
